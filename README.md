@@ -17,3 +17,7 @@ No server. Everything runs in your browser.
 ## Development
 
 Pure HTML CSS JS. No build step. Host on GitHub Pages if you like.
+
+## Tool update
+
+Recognise grouped vCard telephone and email fields exported by address books.

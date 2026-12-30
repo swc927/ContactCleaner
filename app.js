@@ -59,7 +59,7 @@ function parseVCF(text){
       // split property and value
       const idx = line.indexOf(":");
       if(idx === -1) continue;
-      const prop = line.slice(0, idx);
+      const prop = line.slice(0, idx).replace(/^[^.;:]+\./, "");
       const val = line.slice(idx + 1);
       const name = prop.split(";")[0].toUpperCase();
 
